@@ -118,7 +118,7 @@ export default function AboutUs() {
             <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent"></div>
             <div className="absolute bottom-6 left-6 text-left text-white select-none">
               <p className="font-serif text-xl font-bold">The Amorah Advisory Board</p>
-              <p className="text-xs text-amber-400 font-sans mt-1">Lagos, Abuja, and London offices</p>
+              <p className="text-xs text-amber-400 font-sans mt-1">Abuja Headquarters, Maitama and London offices</p>
             </div>
           </ScrollReveal>
 
@@ -257,7 +257,7 @@ export default function AboutUs() {
               Founded on the belief that luxury should be verified, transparent, and seamless, Amorah Realty stands as West Africa’s premier luxury agency. We guide institutional investors, high-net-worth diaspora individuals, and residential owners through acquisitions, leasing, and portfolio liquidation.
             </p>
             <p className="text-gray-500 font-sans text-xs sm:text-sm leading-relaxed font-light">
-              Whether you are acquiring a structural masterpiece in Banana Island or leasing custom executive shortlets in Ikoyi, we ensure zero legal risk, clean documentation, and maximized capital returns.
+              Whether you are acquiring a structural masterpiece in Maitama or leasing custom executive shortlets in Wuse II, we ensure zero legal risk, clean AGIS documentation, and maximized capital returns.
             </p>
           </div>
           <div className="flex flex-col justify-center items-start md:items-end">

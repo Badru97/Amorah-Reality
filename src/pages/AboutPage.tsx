@@ -58,7 +58,7 @@ export default function AboutPage() {
               About Amarlux
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 font-sans font-light leading-relaxed">
-              Offering utmost value to our clients with different and better standards of luxury real estate operations in Lagos, Abuja, and around the world.
+              Offering utmost value to our clients with different and better standards of luxury real estate operations in Abuja, Nigeria, and around the world.
             </p>
           </ScrollReveal>
         </div>

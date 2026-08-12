@@ -301,7 +301,7 @@ export default function LatestProperties({ externalFilter }: LatestPropertiesPro
               Quick Neighborhood Filter:
             </span>
             <div className="flex flex-wrap gap-x-6 gap-y-2.5">
-              {['Ikoyi', 'Victoria Island', 'Lekki Phase 1', 'Lekki', 'Banana Island'].map((name) => {
+              {['Maitama', 'Asokoro', 'Guzape', 'Wuse II', 'Jabi', 'Katampe Extension'].map((name) => {
                 const isChecked = selectedNeighborhoods.includes(name);
                 return (
                   <label

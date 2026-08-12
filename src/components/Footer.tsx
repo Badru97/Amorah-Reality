@@ -50,7 +50,7 @@ export default function Footer() {
           </a>
 
           <p className="text-gray-300 font-sans text-xs sm:text-sm leading-relaxed max-w-sm">
-            Your Premier Real Estate Agency specializing in verified luxury acquisitions, short-stay developments, and high-yield property investment portfolios in Lagos.
+            Your Premier Real Estate Agency specializing in verified luxury acquisitions, short-stay developments, and high-yield property investment portfolios in Abuja.
           </p>
 
           {/* Newsletter Box */}
@@ -101,7 +101,7 @@ export default function Footer() {
                   onClick={() => handleQuickLinkClick('latest-properties')}
                   className="hover:text-amber-400 transition-colors cursor-pointer"
                 >
-                  Amorah Lagos Portfolios
+                  Amorah Luxury Portfolios
                 </button>
               </li>
               <li>
@@ -148,7 +148,7 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin size={13} className="text-amber-400 flex-shrink-0 mt-0.5" />
                 <span>
-                  Plot 14, Block 112, Providus Bank Building, Lekki Phase 1, Lagos, Nigeria
+                  Plot 1024, Diplomatic Drive, Maitama, Abuja, Nigeria
                 </span>
               </li>
               <li className="flex items-center gap-2.5">

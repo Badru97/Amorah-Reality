@@ -110,7 +110,7 @@ export default function IntroStats() {
           
           <ScrollReveal delay={200}>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-navy-900 leading-tight">
-              A premium real estate company in <span className="italic">Lagos</span>, committed to creating value through trusted property expertise.
+              A premium real estate company in <span className="italic">Abuja</span>, committed to creating value through trusted property expertise.
             </h2>
           </ScrollReveal>
 

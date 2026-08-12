@@ -6,7 +6,7 @@ interface NeighborhoodFilterBarProps {
 }
 
 export default function NeighborhoodFilterBar({ currentNeighborhood }: NeighborhoodFilterBarProps) {
-  const neighborhoodsList = ['Ikoyi', 'Victoria Island', 'Lekki Phase 1', 'Banana Island', 'Lekki'];
+  const neighborhoodsList = ['Maitama', 'Asokoro', 'Guzape', 'Wuse II', 'Jabi', 'Katampe Extension'];
 
   return (
     <div className="w-full space-y-4">

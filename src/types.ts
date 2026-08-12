@@ -25,7 +25,7 @@ export interface PropertyListing {
   status: 'For Sale' | 'For Rent';
   bedrooms: number;
   bathrooms: number;
-  location: 'Ikoyi' | 'Victoria Island' | 'Lekki Phase 1' | 'Lekki' | 'Ikeja' | 'Banana Island';
+  location: 'Maitama' | 'Asokoro' | 'Guzape' | 'Wuse II' | 'Jabi' | 'Katampe Extension' | string;
   images: string[];
   isFeatured?: boolean;
 }

@@ -54,7 +54,7 @@ export default function NewDevelopments() {
                 Amarlux New Developments
               </h3>
               <p className="text-gray-300 font-sans text-xs sm:text-sm leading-relaxed max-w-sm">
-                Curated new developments from Lagos's most trusted real estate brand, offering unmatched design aesthetics, capital appreciation, and premier construction quality.
+                Curated new developments from Abuja's most trusted real estate brand, offering unmatched design aesthetics, capital appreciation, and premier construction quality.
               </p>
             </div>
 
