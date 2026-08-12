@@ -19,7 +19,7 @@ export default function Agents() {
   };
 
   const handleConsultation = () => {
-    window.open('https://wa.me/2348123456789?text=Hello%20Amarlux%20Realty%20Advisory%2C%20I%20want%20to%20speak%20to%20a%20property%20specialist.', '_blank');
+    window.open('https://wa.me/2348123456789?text=Hello%20Amorah%20Realty%20Advisory%2C%20I%20want%20to%20speak%20to%20a%20property%20specialist.', '_blank');
   };
 
   return (

@@ -21,7 +21,7 @@ export default function ShortStays() {
 
   const handleVisitShortstays = () => {
     // Open a prompt, alert, or link to WhatsApp with a prefilled text
-    window.open('https://wa.me/2348123456789?text=Hello%2C%20I%20am%20interested%20in%20booking%20a%20luxury%20short-stay%20apartment%20with%20Amarlux%20Realty.', '_blank');
+    window.open('https://wa.me/2348123456789?text=Hello%2C%20I%20am%20interested%20in%20booking%20a%20luxury%20short-stay%20apartment%20with%20Amorah%20Realty.', '_blank');
   };
 
   return (
@@ -32,7 +32,7 @@ export default function ShortStays() {
         <ScrollReveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
           <div className="text-left">
             <span className="text-navy-500 font-sans font-bold text-xs tracking-[0.25em] uppercase block mb-2">
-              SHORT STAYS BY AMARLUX
+              SHORT STAYS BY AMORAH
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-navy-900 leading-tight">
               Our Exclusive Shortlets
@@ -65,7 +65,7 @@ export default function ShortStays() {
               onClick={handleVisitShortstays}
               className="px-6 py-3 border border-navy-200 bg-white text-navy-950 hover:bg-navy-900 hover:text-white font-sans font-bold text-xs tracking-wider rounded-full shadow-sm transition-all flex items-center gap-2 cursor-pointer"
             >
-              <span>Visit Amarlux Shortstays</span>
+              <span>Visit Amorah Shortstays</span>
               <ArrowUpRight size={14} className="text-navy-500" />
             </button>
           </div>

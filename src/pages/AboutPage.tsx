@@ -48,14 +48,14 @@ export default function AboutPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden bg-navy-950">
         <img 
           src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=80" 
-          alt="Amarlux Skyline" 
+          alt="Amorah Skyline" 
           className="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/50 to-transparent"></div>
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto mt-16">
           <ScrollReveal>
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-serif font-bold text-white mb-6 leading-tight">
-              About Amarlux
+              About Amorah Realty
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 font-sans font-light leading-relaxed">
               Offering utmost value to our clients with different and better standards of luxury real estate operations in Abuja, Nigeria, and around the world.
@@ -72,7 +72,7 @@ export default function AboutPage() {
               <div className="rounded-3xl overflow-hidden h-[500px] shadow-2xl relative">
                 <img 
                   src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=800&q=80" 
-                  alt="Amarlux Office" 
+                  alt="Amorah Office" 
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -100,7 +100,7 @@ export default function AboutPage() {
               </div>
               <div className="space-y-6 text-gray-600 font-sans leading-relaxed">
                 <p>
-                  Founded on the belief that luxury real estate requires more than just transactions, Amarlux was established to bring a sophisticated, client-first approach to the West African property market. With years of unparalleled service, our firm has built a reputation for trust, discretion, and market mastery.
+                  Founded on the belief that luxury real estate requires more than just transactions, Amorah Realty was established to bring a sophisticated, client-first approach to the West African property market. With years of unparalleled service, our firm has built a reputation for trust, discretion, and market mastery.
                 </p>
                 <p>
                   What sets us apart is our relentless commitment to our clients. We don't just sell homes; we curate lifestyles and protect investments. From the initial consultation to final closing, our dedicated team ensures every detail is handled with precision and personalized care.
@@ -200,7 +200,7 @@ export default function AboutPage() {
                 SERVICES
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-navy-900 leading-tight">
-                What We Do At Amarlux
+                What We Do At Amorah Realty
               </h2>
             </div>
             <div className="flex gap-2 self-start sm:self-end">

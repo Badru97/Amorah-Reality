@@ -4,7 +4,7 @@ import ScrollReveal from './ScrollReveal';
 
 export default function NewDevelopments() {
   const handleVisit = () => {
-    window.open('https://wa.me/2348123456789?text=Hello%20Amarlux%20Realty%2C%20I%20want%20to%20know%20more%20about%20your%20exclusive%20New%20Developments.', '_blank');
+    window.open('https://wa.me/2348123456789?text=Hello%20Amorah%20Realty%2C%20I%20want%20to%20know%20more%20about%20your%20exclusive%20New%20Developments.', '_blank');
   };
 
   return (
@@ -31,7 +31,7 @@ export default function NewDevelopments() {
             <div className="relative w-full h-48 rounded-2xl overflow-hidden group shadow-md border border-white/5">
               <img
                 src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
-                alt="Amarlux Glass skyscraper render"
+                alt="Amorah Glass skyscraper render"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 referrerPolicy="no-referrer"
               />
@@ -45,13 +45,13 @@ export default function NewDevelopments() {
               className="px-5 py-2.5 bg-navy-400/10 hover:bg-navy-400/20 text-navy-400 rounded-full border border-navy-400/30 text-xs font-sans font-extrabold tracking-wider uppercase flex items-center gap-1.5 transition-all shadow-inner cursor-pointer"
             >
               <Building2 size={13} />
-              <span>Visit Amarlux New Developments</span>
+              <span>Visit Amorah New Developments</span>
             </button>
 
             {/* Typography */}
             <div className="space-y-3">
               <h3 className="font-serif text-2xl sm:text-3xl font-medium text-white tracking-wide">
-                Amarlux New Developments
+                Amorah New Developments
               </h3>
               <p className="text-gray-300 font-sans text-xs sm:text-sm leading-relaxed max-w-sm">
                 Curated new developments from Abuja's most trusted real estate brand, offering unmatched design aesthetics, capital appreciation, and premier construction quality.

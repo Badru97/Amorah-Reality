@@ -263,7 +263,7 @@ export default function AboutUs() {
           <div className="flex flex-col justify-center items-start md:items-end">
             <button
               id="about-contact-us-btn"
-              onClick={() => window.open('https://wa.me/2348123456789?text=Hello%20Amarlux%20Realty%20Advisory%2C%20I%20want%20to%20consult%20on%20buying/renting%20a%20property.', '_blank')}
+              onClick={() => window.open('https://wa.me/2348123456789?text=Hello%20Amorah%20Realty%20Advisory%2C%20I%20want%20to%20consult%20on%20buying/renting%20a%20property.', '_blank')}
               className="px-8 py-4 bg-navy-900 hover:bg-navy-500 hover:text-navy-950 text-white font-sans font-bold text-xs tracking-wider uppercase rounded-xl shadow-md transition-all flex items-center gap-2 group cursor-pointer"
             >
               <span>Contact Us</span>

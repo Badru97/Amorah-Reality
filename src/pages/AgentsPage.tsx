@@ -24,7 +24,7 @@ export default function AgentsPage() {
       <section className="relative h-[400px] md:h-[500px] flex items-center justify-center overflow-hidden bg-navy-950">
         <img 
           src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2000&q=80" 
-          alt="Amarlux Team" 
+          alt="Amorah Team" 
           className="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>

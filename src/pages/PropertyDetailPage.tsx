@@ -240,7 +240,7 @@ export default function PropertyDetailPage() {
             {/* Schedule Viewing Form */}
             <div id="schedule-viewing" className="bg-navy-950 rounded-2xl p-6 sm:p-8 text-white shadow-xl">
               <h3 className="text-xl font-serif font-bold mb-2">Schedule Viewing</h3>
-              <p className="text-sm text-navy-200 mb-6 font-light">Schedule a viewing with Amarlux and let our team help you find the perfect property.</p>
+              <p className="text-sm text-navy-200 mb-6 font-light">Schedule a viewing with Amorah Realty and let our team help you find the perfect property.</p>
               
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
                 <div>

@@ -5,7 +5,7 @@ import ScrollReveal from './ScrollReveal';
 
 export default function Blog() {
   const handleBlogClick = (title: string) => {
-    window.open(`https://wa.me/2348123456789?text=Hello%20Amarlux%20Realty%2C%20I%20read%20your%20blog%20post%20"${encodeURIComponent(title)}"%20and%20would%20like%20more%20details.`, '_blank');
+    window.open(`https://wa.me/2348123456789?text=Hello%20Amorah%20Realty%2C%20I%20read%20your%20blog%20post%20"${encodeURIComponent(title)}"%20and%20would%20like%20more%20details.`, '_blank');
   };
 
   return (
