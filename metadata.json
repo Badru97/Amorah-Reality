@@ -1,0 +1,8 @@
+{
+  "name": "Amorah reality",
+  "description": "Premium real estate brokerage website with interactive listing carousels, short lets, currency conversion, custom search filters, and scroll reveal animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

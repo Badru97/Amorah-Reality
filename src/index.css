@@ -1,0 +1,89 @@
+@import "./styles/fonts.css";
+@import "./styles/theme.css";
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Satoshi", system-ui, sans-serif;
+  --font-sans: "Satoshi", system-ui, sans-serif;
+  
+  --color-navy-50: #f6f7f9;
+  --color-navy-100: #e8ebf0;
+  --color-navy-200: #d0d6e0;
+  --color-navy-300: #a5b0c2;
+  --color-navy-400: #D4AF37; /* Vibrant Gold Accent */
+  --color-navy-500: #E5C158; /* Bright Gold Accent */
+  --color-navy-600: #B8860B;
+  --color-navy-700: #2C323F;
+  --color-navy-800: #141720;
+  --color-navy-900: #0D0F16;
+  --color-navy-950: #08090E;
+  
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #fbf3d5;
+  --color-gold-200: #f5e6ad;
+  --color-gold-300: #e5c158;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #c59b27;
+  --color-gold-600: #a37c1e;
+  --color-gold-700: #886315;
+  --color-gold-800: #6f5010;
+  --color-gold-900: #5c420c;
+  --color-gold-950: #332306;
+
+  --animate-marquee-left: marquee-left 45s linear infinite;
+  --animate-marquee-right: marquee-right 45s linear infinite;
+  --animate-marquee-left-fast: marquee-left 35s linear infinite;
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* Custom scrollbar styling for high-end aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f6f7f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #d0d6e0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll reveal helper states */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
